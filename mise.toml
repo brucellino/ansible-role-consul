@@ -1,7 +1,7 @@
 [env]
 
 [tools]
-consul = "2.1.0"
+consul = "2.1.1"
 vault = "2.2.2"
 packer = "1.16.3"
 "pipx:ansible" = "15.0.0"
