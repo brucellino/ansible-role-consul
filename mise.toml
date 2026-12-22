@@ -2,7 +2,7 @@
 
 [tools]
 consul = "2.1.1"
-vault = "2.2.2"
+vault = "2.2.3"
 packer = "1.16.3"
 "pipx:ansible" = "15.0.0"
 "pipx:ansible-core" = "2.22.1"
